@@ -4,6 +4,6 @@
     "builder": "NIXPACKS"
   },
   "deploy": {
-    "startCommand": "python3 linjian_server.py"
+    "startCommand": "npm start"
   }
 }
